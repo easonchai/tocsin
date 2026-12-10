@@ -17,6 +17,6 @@
   },
   "homepage": "https://tocsin-eth.vercel.app",
   "dependencies": {
-    "viem": "^2.57.16"
+    "viem": "^2.58.10"
   }
 }
